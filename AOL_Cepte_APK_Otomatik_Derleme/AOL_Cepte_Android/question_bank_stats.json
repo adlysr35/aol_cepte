@@ -1,0 +1,13 @@
+{
+  "app": "AÖL Cepte",
+  "version": "1.0.0",
+  "subjects": {
+    "Türk Dili ve Edebiyatı": 200,
+    "Matematik": 200,
+    "Tarih": 200,
+    "Coğrafya": 200,
+    "Biyoloji": 200
+  },
+  "totalQuestions": 1000,
+  "note": "All bundled questions are ORIGINAL_DEMO variants, not verified official past exam questions."
+}

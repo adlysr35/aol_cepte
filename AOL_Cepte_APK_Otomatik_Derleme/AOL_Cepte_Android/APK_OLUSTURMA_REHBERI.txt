@@ -1,0 +1,18 @@
+AÖL CEPTE - APK'YI ÇEVRİM İÇİ OLUŞTURMA
+
+Bu proje GitHub Actions ile APK derleyecek şekilde ayarlanmıştır. Bilgisayarınızda Android Studio veya Android SDK kurmanız gerekmez; GitHub hesabı gerekir.
+
+1) https://github.com adresine girip ücretsiz hesap açın veya oturum açın.
+2) Sağ üstteki + menüsünden New repository seçin.
+3) Repository name alanına AOL-Cepte yazın. Public veya Private seçebilirsiniz. Create repository'ye basın.
+4) Yeni depoda Add file > Upload files seçin.
+5) Bu ZIP'ten çıkan AOL_Cepte_Android klasörünün İÇİNDEKİ tüm dosya ve klasörleri (app, .github, build.gradle.kts, settings.gradle.kts vb.) sürükleyip yükleme alanına bırakın. .github klasörünün de yüklendiğinden emin olun.
+6) Commit changes düğmesine basın.
+7) Depoda Actions sekmesini açın. "AÖL Cepte APK Derle" iş akışını seçin. Gerekirse Run workflow düğmesine basın.
+8) İşlem tamamlanınca aynı sayfadaki son çalıştırmaya girin. Sayfanın altındaki Artifacts bölümünde AOL-Cepte-debug-APK dosyasını indirin.
+9) İnen ZIP'i açın. İçindeki app-debug.apk dosyasını Android telefonunuza gönderip açın ve yükleyin. Telefon izin isterse bu kaynaktan uygulama yüklemeye izin verin.
+
+NOTLAR:
+- Bu, test amaçlı imzasız olmayan debug APK'dır; Android'e yüklenebilir. Google Play'e yayımlamak için ayrıca imzalı release paketi gerekir.
+- İlk derleme birkaç dakika sürebilir.
+- Mevcut soru havuzu 5 derste 200'er demo kayıttan oluşur. Bunlar doğrulanmış MEB çıkmış soruları veya 200 farklı editör onaylı soru değildir.
